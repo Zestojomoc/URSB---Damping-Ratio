@@ -1,0 +1,23 @@
+# Python / Backend
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime SQLite database (auto-created & seeded on startup)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.DS_Store
+Thumbs.db

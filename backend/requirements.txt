@@ -1,0 +1,8 @@
+obspy>=1.4.0
+scipy>=1.11.0
+numpy>=1.26.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+aiosqlite>=0.20.0
+pydantic>=2.6.0
+reportlab>=4.1.0
