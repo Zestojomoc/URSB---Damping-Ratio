@@ -9,6 +9,7 @@ import StructuralSwayModelCard from './components/StructuralSwayModelCard';
 import SecondaryKpiRow from './components/SecondaryKpiRow';
 import TrendChartCard from './components/TrendChartCard';
 import EventLogCard from './components/EventLogCard';
+import StationLocationMapCard from './components/StationLocationMapCard';
 
 export default function App() {
   const [dashboard, setDashboard] = useState(null);
@@ -353,6 +354,9 @@ export default function App() {
               events={dashboard?.events || []}
               onNotify={showToast}
             />
+
+            {/* 6. Sensor Station Location Map (Bottom of Dashboard) */}
+            <StationLocationMapCard telemetry={activeTelemetry} />
 
             <footer className="pb-4 pt-1 text-center text-[11px] text-slate-400">
               AM.RE990 (Location 00) · Raspberry Shake 4D Roof-Level SHM · SQLite Local Telemetry Store
